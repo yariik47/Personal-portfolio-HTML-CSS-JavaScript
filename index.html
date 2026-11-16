@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Байдавлет Ярмухаметов — Python Backend Developer. Портфолио, навыки и проекты."
+    >
+
+    <meta name="author" content="Байдавлет Ярмухаметов">
+
+    <title>BY.DEV — Байдавлет Ярмухаметов</title>
+
+    <!-- Основные стили -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Адаптация под разные устройства -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Стили анимаций -->
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- Подключение JavaScript -->
+    <script src="js/main.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/animations.js" defer></script>
+</head>
+
+
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <!-- Логотип -->
+            <a href="#home" class="logo">
+                BY<span>.</span>DEV
+            </a>
+
+            <!-- Кнопка мобильного меню -->
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Открыть меню"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Навигация -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Технологии</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Основное содержимое -->
+    <main>
+
+        <!-- Главный экран -->
+        <section class="hero section" id="home">
+
+            <div class="hero-glow"></div>
+
+            <div class="hero-content container reveal">
+
+                <p class="hero-label">
+                    <span class="status-dot"></span>
+                    OPEN TO WORK
+                </p>
+
+                <h1>
+                    Байдавлет<br>
+                    <span>Ярмухаметов</span>
+                </h1>
+
+                <h2>Python Backend Developer</h2>
+
+                <p class="hero-description">
+                    Разрабатываю backend-приложения и REST API.
+                    Изучаю архитектуру программного обеспечения,
+                    асинхронное программирование и микросервисы.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        Посмотреть проекты
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Связаться
+                    </a>
+                </div>
+
+                <div class="hero-stack">
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>PostgreSQL</span>
+                    <span>Docker</span>
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-arrow">↓</span>
+            </a>
+
+        </section>
+
+
+        <!-- Обо мне -->
+        <section class="about section" id="about">
+
+            <div class="container reveal">
+
+                <p class="section-label">01 / ABOUT</p>
+
+                <h2 class="section-title">
+                    Обо <span>мне</span>
+                </h2>
+
+                <div class="about-content">
+
+                    <p>
+                        Я начинающий Python Backend Developer.
+                        Интересуюсь разработкой серверных приложений,
+                        проектированием REST API и архитектурой backend-систем.
+                    </p>
+
+                    <p>
+                        Получаю образование в УГАТУ по направлению
+                        «Математическое обеспечение и администрирование
+                        информационных систем».
+                    </p>
+
+                    <p>
+                        Работаю инженером по сопровождению проектов
+                        автоматизации и роботизации производственных процессов.
+                        Этот опыт помогает мне системно подходить к решению
+                        технических задач.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Технологии -->
+        <section class="skills section" id="skills">
+
+            <div class="container reveal">
+
+                <p class="section-label">02 / TECHNOLOGIES</p>
+
+                <h2 class="section-title">
+                    Мой <span>стек</span>
+                </h2>
+
+                <p class="section-description">
+                    Технологии, с которыми я знакомлюсь и работаю
+                    в процессе обучения и разработки проектов.
+                </p>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <span class="skill-number">01</span>
+                        <h3>Python</h3>
+                        <p>Основы языка, ООП, асинхронность</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">02</span>
+                        <h3>FastAPI</h3>
+                        <p>Backend-разработка и REST API</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">03</span>
+                        <h3>PostgreSQL</h3>
+                        <p>Реляционные базы данных</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">04</span>
+                        <h3>Redis</h3>
+                        <p>Кэширование и хранение данных</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">05</span>
+                        <h3>Docker</h3>
+                        <p>Контейнеризация приложений</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">06</span>
+                        <h3>Git</h3>
+                        <p>Контроль версий и GitHub</p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Проекты -->
+        <section class="projects section" id="projects">
+
+            <div class="container reveal">
+
+                <p class="section-label">03 / PROJECTS</p>
+
+                <h2 class="section-title">
+                    Избранные <span>проекты</span>
+                </h2>
+
+                <p class="section-description">
+                    Здесь будут представлены мои учебные и практические
+                    backend-проекты.
+                </p>
+
+                <div class="project-placeholder">
+                    <span class="project-icon">⌘</span>
+                    <h3>Projects are coming soon</h3>
+                    <p>
+                        Сейчас я работаю над первыми проектами.
+                        Скоро здесь появятся их описание и исходный код.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Контакты -->
+        <section class="contact section" id="contact">
+
+            <div class="container reveal">
+
+                <p class="section-label">04 / CONTACT</p>
+
+                <h2 class="section-title">
+                    Давайте <span>общаться</span>
+                </h2>
+
+                <p class="section-description">
+                    Открыт к профессиональному общению,
+                    обмену опытом и предложениям о сотрудничестве.
+                </p>
+
+                <a href="mailto:your-email@example.com"
+                   class="btn btn-primary">
+                    Написать мне
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Подвал -->
+    <footer class="footer">
+
+        <div class="container">
+            <p>
+                © <span id="current-year"></span>
+                Baidavlet Yarmukhametov.
+                All rights reserved.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

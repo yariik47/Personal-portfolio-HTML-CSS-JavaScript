@@ -1,0 +1,61 @@
+
+/* ========================================
+   BY.DEV — ANIMATIONS
+======================================== */
+
+/* Анимации и визуальные эффекты будут здесь */
+
+/* ========================================
+   BY.DEV — ANIMATIONS
+======================================== */
+
+
+/* Плавное появление элементов */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Анимация индикатора прокрутки */
+
+.scroll-arrow {
+    animation: arrow-move 1.5s infinite;
+}
+
+@keyframes arrow-move {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(7px);
+    }
+
+}
+
+
+/* Уважение системной настройки уменьшения анимации */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
