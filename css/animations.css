@@ -30,7 +30,10 @@
 /* Анимация индикатора прокрутки */
 
 .scroll-arrow {
-    animation: arrow-move 1.5s infinite;
+    animation-name: arrow-move;
+    animation-duration: 5s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
 }
 
 @keyframes arrow-move {
@@ -56,6 +59,11 @@
         animation-duration: 0.01ms !important;
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
+    }
+
+    /* Возвращаем заданную скорость стрелки */
+    .scroll-arrow {
+        animation-duration: 5s !important;
     }
 
 }
