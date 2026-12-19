@@ -26,7 +26,7 @@ python -m http.server 8000
 
 ---
 
-## 🛠 Технологии
+## Технологии
 
 - **HTML5** — семантическая разметка
 - **CSS3** — кастомные свойства (CSS Variables), Flexbox, Grid
